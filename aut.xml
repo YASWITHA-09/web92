@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="aut.xsl"?>
+
+<!DOCTYPE BookStore SYSTEM "aut.dtd">
+
+<BookStore xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+           xsi:noNamespaceSchemaLocation="aut.xsd">
+
+    <Book>
+        <Title>Introduction to XML</Title>
+        <Author>Samson Smith</Author>
+        <ISBN>9781234567890</ISBN>
+        <Publisher>Tech Publications</Publisher>
+        <Edition>2</Edition>
+        <Price>450.00</Price>
+    </Book>
+
+    <Book>
+        <Title>Web Technologies</Title>
+        <Author>Mahalakshmi</Author>
+        <ISBN>9780987654321</ISBN>
+        <Publisher>Global Learning</Publisher>
+        <Edition>3</Edition>
+        <Price>550.00</Price>
+    </Book>
+    <Book>
+        <Title>Physics</Title>
+        <Author>kamani lakshmi</Author>
+        <ISBN>9780987946311</ISBN>
+        <Publisher>Global livin</Publisher>
+        <Edition>5</Edition>
+        <Price>650.00</Price>
+    </Book><Book>
+        <Title>chemistry</Title>
+        <Author>Sudhamani</Author>
+        <ISBN>9780987694687</ISBN>
+        <Publisher>Andhra Tech</Publisher>
+        <Edition>4</Edition>
+        <Price>590.00</Price>
+    </Book>
+
+    <Book>
+        <Title>Data Structures</Title>
+        <Author>Johnson Denmark</Author>
+        <ISBN>9781122334455</ISBN>
+        <Publisher>Academic Press</Publisher>
+        <Edition>1</Edition>
+        <Price>600.00</Price>
+    </Book>
+
+</BookStore>
